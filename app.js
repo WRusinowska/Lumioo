@@ -289,7 +289,7 @@ function home() {
         `</div>` +
         `</div>` +
         `<div class="hero-art">` +
-        `<img src="assets/lumio-hero.webp" alt="${L(
+        <img src="lumio-hero.webp" alt="${L(
             'Przestrzenne, opalizujące logo Lumio — żarówka w szklanej kuli',
             'Iridescent 3D Lumio symbol — a lightbulb in a glass orb'
         )}" fetchpriority="high" />` +
@@ -298,7 +298,7 @@ function home() {
         `</section>` +
         `<div class="container feature-ribbon">${features.map(f => (
             `<a class="feature-card" href="#/${f[0]}">` +
-            `<img src="assets/${f[1]}.webp" alt="" loading="lazy"/>` +
+            <img src="${f[1]}.webp" alt="" loading="lazy"/>` +
             `<div>` +
             `<h3>${L(f[2], f[3])}</h3>` +
             `<p>${L(f[4], f[5])}</p>` +
